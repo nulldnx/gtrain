@@ -2,6 +2,8 @@
 
 Escena ferroviaria ASCII en **C puro** con **TrueColor (24-bit)** y paleta **Gruvbox Material** (`#282828`), sin dependencias externas ni flags.
 
+![gtrain](assets/preview.png)
+
 ## Compilar e instalar
 
 ```bash
